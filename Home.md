@@ -6,15 +6,19 @@ In this analysis, I am trying to address the issue that whether there is a corre
 1.read the data and parse them into lists 
 >status.csv=censorship data regarding the socioeconomic index, including income
 >affordable.csv=affordable housing unit 
+
 2. after creating two lists, I found there are some areas missing on that sheet, so I created two sets and found the difference and manually add the missing areas into that sheet, with 0 for the parameter
 >parse.py = how to parse data
 >transform.py = make to sets and found the missing area
 >affordable2.csv = manually added the missing area with 0 for affordable housing unit number
+
 3. After creating a new csv file with the same length and same orderI created two lists containing income and number of affordable housing units in the same order and same length. 
 >affordable2.csv
 >status.csv
+
 5. I put these two lists into a scipy pearsonr test and got the r and p 
 >pearsonr.py
+
 6. I tried to do the unit test for my parsing data by confirming the length of my list is what i want, I also attempted to test the pearsonr test by choosing some known list and result
 >pearsonr.py
 
